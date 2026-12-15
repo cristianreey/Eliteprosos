@@ -1,101 +1,101 @@
 {
-  "updatedAt": "2026-12-14T03:40:01.488Z",
+  "updatedAt": "2026-12-15T00:45:45.218Z",
   "hoursWindow": 168,
   "items": [
     {
       "category": "Deporte",
-      "title": "El Mareastur, campeón de la Liga Nacional de Natación Paralímpica tras el Open de Oviedo - La Nueva España",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaW1HRGRpdmdvQVg5YWpfMlFNQ0lLaTFPYnktQ0tfR0tsV19HbWNfSTNVd1ltVC1Id2J0dU9KeDk3UkhLdnRINHFlSnRyMHdsVjZlQnpCTm1LaUNDcnRXNzF4MnZac2VMdUVZRm41OTRlVV9Cakt0YU9FTVJ2QUhjcTRGLTZmb0hGZDhZVE5udXhmYmtiTUwxNlVHUWRwUHI1NGlnWXB3Ykk1cDNH0gGyAUFVX3lxTE9GOGlidTgyQng5T1YtQk8zdXd3RUJqcTdIZUFiVmVLNXZfd1hiQ2Vobld6QjJkNF9JY2tCTnQxeFdsZnlJUW9GMXdJSUItRnctMmtBOXBmSXBtWWk3ck1VbVQ2LVBxUHA5aEdmZHMwT3pMOHluaWdhUFZSOXJ5eXl0M29wR3pleTJMOFBsVE5JZVNPMmIyTHdwZjB0LURKcXNYSl84eDRLWE1IRkN5TFRQVmc?oc=5",
-      "source": "La Nueva España",
-      "pubDate": "Mon, 14 Dec 2026 03:00:22 GMT",
+      "title": "Celebrada la I Gala Premios del Deporte Diputación de Badajoz que será itinerante por toda la provincia - Infoprovincia",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaVBsbk5qdG5nR0NMZk8xcTlhUjcyUDlxZ0R1OXU4TmRZc0EtT1lpWExTNVhObHo0aEZBV2JrM2dpX1V4OFNzNlZSakIzWWEyLVB0WmRLZDdWNFl6Y1czRFFDVXpEUjl5S05acG44NnV1Y3dQV1BUWngxcmhFRVhIRVhmOUtMNjVudWwtbUxrM1RCSi11RndmWEpyUGFpcDlBTTd3SGlEeHcwVjZ3OG5lVkkyQ0NpcnpHa2VmRnFoVE0yWXdfTUw2WXBILW1pYmpQakJCbDh0azM?oc=5",
+      "source": "Infoprovincia",
+      "pubDate": "Mon, 14 Dec 2026 23:43:47 GMT",
       "imageUrl": ""
     },
     {
       "category": "Deporte",
-      "title": "Resultados del Deporte Burgalés del 11 al 13 de diciembre - Revista Forofos",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1lzNUozd0NVYm1RT2lWYmpBU1U4ZTY4aWpmTTNUYlNYRThxSlZLcy1UZklDRU11VFVqM0dJZ2k5OHpYRmc1UEJ5WWZjSW9xSnZQbVAydXFsSTF2T1V6SGU2SzVmalFtTnczUGFndV9YVmlCOGhvYUFrd1ZZc2tYTnV4V1dPQldBRGVYSjh1eHlaajBNXzZRdjB4NkQ?oc=5",
-      "source": "Revista Forofos",
-      "pubDate": "Mon, 14 Dec 2026 00:03:24 GMT",
+      "title": "Arroyolandia también es deporte en Naviddad - El Norte de Castilla",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSTNCZFRUR2ItY2VhX0pELWJXWmNSV3d5UHF3VW9fRWlCUUx3UXMtZnZFLV93ZEh0VUtsSERrWlhGdXQzTUJnMTQ1UTktQWdrZm44alJtWXI4SjZBemFPc29KckZ1OFF6NjhEQ2lWNW9zVkNhMjVabjc5VGNGS0lVWnNVbUhPWTZ2VlFkR1VjcU9BWi00VmFJadIBngFBVV95cUxNdjNsZEhsdnUyRDQ5Tmx5OEZmVndzQ0IxejNHNVBrTDBGN3dya3lQMzZUR3BWTDJhT0phUkx0ZGxDX2hKZGtoODVsM2V0OUFXWXpLWk4tc1VWanFuNjNXRUs0TDhQQkQxNmZEb2pvUEtZNjkxTjBXYTRJS01uSUZ5eWhfVm14Ykoydlp6T0dhUjlCUnFQdHhBdjFjN01KUQ?oc=5",
+      "source": "El Norte de Castilla",
+      "pubDate": "Mon, 14 Dec 2026 22:16:32 GMT",
       "imageUrl": ""
     },
     {
       "category": "Deporte",
-      "title": "Santa Cruz prepara un protocolo contra la violencia hacia menores en el deporte y el ocio - El Burgado Digital",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOa1FSSkxJWWRrRk1Vd0NpZXJOZkxNOGYxcGdJQ1BjVktSU3B0LWduRThYRFBXZDR3aUt3VlJKelZ5dDZXWVNzY29EbGNXM0NpNkY1MFlFYTZDRTFXdVJ4Y1BjLWFPeVBGOURVWGlwWWJKeF9ycWdycE5BTFVvZWN2Y1JGelJpWWRrS1Q3bWtwUEkyWDJOODNXeXNSZm9ZcXc2Z0U3MTZObXEyNHJ4QXZ5NUpB?oc=5",
-      "source": "El Burgado Digital",
-      "pubDate": "Mon, 14 Dec 2026 00:01:52 GMT",
+      "title": "Liga AXA de Natación Paralímpica 2026. Oviedo - dbSportpress",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uNXZUbF9EMTd5ZldoeDFpdWdKMWVuMVdVM2U4SnBkRmp1VUZ1aEg2Vl9pUEFZRzAyWVpEQUo0Q0Z0QjhlS1huNkRidzFrLXhaa29idjBOd0JSQUpQMTFUM3ZiTGJZTU1MYXlWOXIwRTZaejRBMkE?oc=5",
+      "source": "dbSportpress",
+      "pubDate": "Mon, 14 Dec 2026 21:53:20 GMT",
       "imageUrl": ""
     },
     {
       "category": "Deporte",
-      "title": "Juanma Castaño y Manolo Lama recuerdan la figura de Pasqual Maragall: \"Una persona clave para el deporte español\" - COPE",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeGVfZjRUT3pRaUtFSzd2VmpwZXFVTmE3YW9lLTdGSFhhaE5xVDNjTF9SVnpYMHJKOGJtT2dGaklzdTM1VHJWQ1FtZG5CYUNoTDIwQ1NzaV9KUUxBM25DMncyeElxazN0UHFBdjF0SlVtYklMZ2FiSlpuMzVrbWVoTG1ZNWpXYzRTcE1iOUI4UmdraDZUaGFfUDhDbkN0enhZN1JTTF9qZl9ycXFOeWtmSGFhSEM1WkFTa0tCZHBZczFhUy04NFV1c0F1OHROUW1TN2tyR1ctUGZQX3p0VUhQWExEUjVHR25ZZnhHQ0hBS0xNY2txLUE1dNIB_gFBVV95cUxPWGx6OFY2VkFXOWlRQWZFbmpwc2RHMjI5YTd4a1Z0enBYNzNnTUdWbzg0WnlKSGpXTTk5UHhtQmZLUmtFWGlKWFVkSHU2OXlTQ2l1eGRhMElFVC1XeDVkTS0tMFB0bm1Obl9Jdk1ySk9LUTJtUkJ4NE1uRzZaeHJTZEJ4THk3S1dLeUxBN3piRWNNaFZZQXJOVDZyR2l6OU5INjdwMF9lZGhjNUk4bjFQelA0U1BRS0s0OG1DMmYxcGpSZEdmbGFMUTJPLW1KcGtrZzBGM1VHX0N5bUVYMkk2Znl4ZzhMd09wLWZwZzJaZVY5Rzh0X0FlcXo4dUZrUQ?oc=5",
-      "source": "COPE",
-      "pubDate": "Sun, 13 Dec 2026 23:30:34 GMT",
+      "title": "Emociones, reivindicaciones y ejemplos de trabajo constante marcaron los Premios al Deporte de Cuéllar Javier Rodriguez - Cadena SER",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPNk1waFZQa1VTYWhldDhEQlZGaklIYVVpZFdxX28zVTVCeDROcV9XTGM2Z2huMmlVYV93cG5RVWFFQ2tPYjRuVGM2OFlNNGkzd3FPclpCbHlGSFhkTVRzTmZ2c2h0QmtJR0FOWDZrSkk0NHdCUEh0MTgxLXNoczVoYzF3Y3FSQjJqQWc1MHJ5SDFwaEp1eDdDaDNxcjJ2RmdadVpsbzZ5UG1FcHUzdFlfdEdtRXVVQmdRTUxlbFNFbmI2Mmlha1ZCQ21JQ2NfaUVEaVZYdFRWLWtJZW5zUmZzRkVSd3loQUpkeklZczJMWVZ0R0QwNzZDZXY0ZUxIcWdiWHRXSkJjcU8tVEVs0gGgAkFVX3lxTE5hMmNpdXE5RjRQdkNRZGVjY1FKY282YlNrNHpIX1VhYm9JV0txR0k0U3N3X0syalVQVzFrNHZiMkk0OTFTWFpjZEVWTXFsa3NQN3pKS3RCVk5qOW9hU3p0NFlXQ24tTjJaUnJpWi1tM2l0UDIwcXRiNnNKdjl0UV9fb3RGYWFqMlRYYjNieU5aM05aTFJnVjMtTWdWazFGWks5TGxnb3VFN01wUm1LcklIeTdFbFk2UTFxU1BXYnltbFdZdnFtamFSQTBhQjZNRURBU0t0UXVXUGNmUGFfOFdINDdEZXc0QjZhWnhob1doVTNkbzBqZGtYR0NhcWUxTnZ5OVJuWGYxNDJPOGtHV2toTmVKb0Vuak1jZ1Zyb1p2aA?oc=5",
+      "source": "Cadena SER",
+      "pubDate": "Mon, 14 Dec 2026 21:49:35 GMT",
       "imageUrl": ""
     },
     {
       "category": "Deporte",
-      "title": "El mundo del deporte despide a Pasqual Maragall, el alcalde olímpico - Mundo Deportivo",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcVhSVEZUUXpZTkxQckJRTDIyVzBPOXF6RUM1ZVBCemRDcUloOS0wNkJRX1RaZEhaWDljMi1Iek1acUdfMlhvaGlSc2M4c3lJZ09TUGp0T2dYQ1JWRV91SEl0cTZzX1RUV0V3NzBITG5seEJ0N1VSdXo0cEpRVWg2VFdGT3ZtRkQ1U1RkallSMjA3cFpaT09qZjRxZklkXzJ6MmFJdW9ZQndmRC0xX1BJZ0FlUTVIeDFhMXhXazZHTWNaa09G0gHSAUFVX3lxTE1NcXF3T2p1UVpDOFVPbUhEa3ZjbnlXb01hSWIyUHRMbWRRQVYwdktaOTlnMUZIVlUyS1BtTmYyZm4tWU9feGtBNk96Vy1EVmc3NU04SjhCSlhaQkZrdEtYWjFVNGFlMlpka25HVkJTdXU3ci1xN2ZNR3R6bDVveFFEU2RHNUNfdDdaLV9QUWxacFlqaHI3QWRfbUppSlYtTkpjdEFyeXhBXzdtMTY0SU1kVGpIUVBKVDhZdURnUGJpOHJrQzZGN2xEQkU4VV90N3E5UQ?oc=5",
-      "source": "Mundo Deportivo",
-      "pubDate": "Sun, 13 Dec 2026 23:07:00 GMT",
+      "title": "Noticias del día 14 de Diciembre de 2026 - Deportes de la Isla",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UTDRmV2xJbTA4ZGs1Y1J1bXpKOUVVOHptWl9sbEFzY3RqNXRTc2xiSXhuVndOMndvU2RyaTdpTWdIaUVXZVpHSVFKYWJtR1ZpdXpHdE43eGU4bll2MFU2SkF0NA?oc=5",
+      "source": "Deportes de la Isla",
+      "pubDate": "Mon, 14 Dec 2026 21:29:00 GMT",
       "imageUrl": ""
     },
     {
       "category": "Deporte",
-      "title": "El mundo de la política y el deporte llora la muerte de Pasqual Maragall - EL PAÍS",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNXZJQzV2b2p6MG5KWGY0WjV5Q2R6U214eEhNZGVCXzZWMFh0bnpfTDRKZDREYk9zLXpiMmxWVVlqV3FSLVdDM1Nob3RTa2dFbzRxVkF0NXM1QU1ZOUdwVnNsMU5NLXpxbTNXRHVFN29QamFzQVRBbDJOV0FQR1hfMnE4TTlYWml3bmhoUWt0SWFZQ1FtOFJzVl9wRTBWVWczRGFlZU9ZdlBjTTJTMHB4SEZ0X2VsXzJweE5KR3Rfc3J6UdIB1gFBVV95cUxPMWl6ejJQUkw1WFpPM0xOMHJqa1VTWGZ0bnBGT1Vodm82dzZKYXdwMll4Nl8tdk41WU01a1Rhb3BuLUpqOG10VVRWYTdLNmN2N3EwbzRQZmlqNUlTY0p1RFdfdTRIQ0wwWkJRX1JKN0JhbUNXeWQtQ3dsRXJuajU4SHFZcWU2dm9lZllxZk92cFoxSWxWcjRMNDU3S2FuR01DUzYyMW40a094Y3ZidW9pLXE0U2gzcnNxTzRhRjM2QWFHcy1PRXNocnBhZTFkZVY0N1k5NXFn?oc=5",
-      "source": "EL PAÍS",
-      "pubDate": "Sun, 13 Dec 2026 22:55:09 GMT",
+      "title": "La Diputación de Badajoz premia a quienes hacen grande el deporte: \"Detrás de cada medalla hay un camino previo de constancia\" - La Crónica de Badajoz",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOFZyNnY0bzNYNmptdVhqLUFZdU5wWDE4MjN0SnhNNjZKMXpFSFRVVVNiMlFNajdybTFFUlpYM0MxbXpIOGxvSFVHWjFpeDA0MlNmRU1lVzZUV3Q2Y1E1WjFHeUlmaVNqVGVBcmhQM195Q2pfeWxmMzNTc0lMUTVuUTNZT19vLU94bHQtcmpjYkZQWl9iRWdRaDZEN2J3SUdNNzdfbERB0gGrAUFVX3lxTE9aNTAtbkVjNXNHc1ZFRUJIV2ZwN01oT3NvQkxiSHRwckJvSUl2YUxJeEwwWXN3ekZjRTJmU3NNeVBmeW1xY1YtRG9PeHkxc1ZyTHN0Y2xwZlFueHNlWmY0LWF1WGtDTnlPeGFXc0hOd3YxWkx5UWJJWnp6QkgxMTZNdEgzeDQ0ckZpSnY2Ym50OWVsdDVjU0hsNWxlMlNJOGQtMjZtanFuakFFUQ?oc=5",
+      "source": "La Crónica de Badajoz",
+      "pubDate": "Mon, 14 Dec 2026 21:22:44 GMT",
       "imageUrl": ""
     },
     {
       "category": "Deporte",
-      "title": "Pasqual Maragall, una vida dedicada a Barcelona, Catalunya y al deporte - Mundo Deportivo",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNHdjVlNKS3prSzRyOWhfaTJrbHY0MGJpSVZVRmJSRDJEU2hVVGIybEhSM0w2THB6aEhVR2tjUThhYWJWZlVGdlhPOENCNFBRR0lGejBxTGVuYmdqQU1Zbmx1UXlCalFJeXR0bkZaN3JFdVJZTEdWRDl3Y2hrMXJYWlJQQWphcWtvamY2cWplaTRGSmtpSUg3MkEwbU5KOXhjQUZBZWdiSGpEazNsOWF5aVdTY0tyaElUX0M3SlE3MkVmV1lqdkRkWUh2QdIB2AFBVV95cUxQLVZuU0dsbWxoS2VSajJJSUtESWNDd2s2NzlfRlpBT3ZYOW5xb2ZobUx1QTkzWTBST09HMGZkMEs3eXF6WnBMS2RvbklLQWhFUFFkdTQycHdkWm5GbWFZLW5LbzZRYTFjR19RSU1pS18zTFgyeGp4bWk0SUc2VzhQdUtkREY5c1lJeGhWeE5UQjRoWW82ZnhfYUNiTlF5MC1JOGNJRGN4OFdHSWZaakdBd184cE5fVDhmWDJGU3F1QWFyaThyRUVneExOclJiOWI1TGVRbEt4UUw?oc=5",
-      "source": "Mundo Deportivo",
-      "pubDate": "Sun, 13 Dec 2026 22:31:58 GMT",
+      "title": "Deporte y solidaridad en una jornada para dar visibilidad a la enfermedad del parkinson - Tribuna de León.",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeVZ4aG9WdFZQNVVLV3R3YmJaNjdLaE1SM005Z2FDNTlYb0MwZkpyZXh2SzEzNzRXRjUtdlU5OWZQYWd1S1lMVXZ6SWw0ZlNHQTJzWTNTYWxZVHVSSXpxbDlETTdqUmxiTFB1X2RROWIxWXhreTg3d0llRmRZRTlndElhbkx3SWVFbVpOaGppLTNMTnFrSEw3RTJxRXZuV0paR1B0MmNGcGVydlRDdHVfaGRxcFY1YTJzeTFLMGZvTENtT2dVT0U3M093OA?oc=5",
+      "source": "Tribuna de León.",
+      "pubDate": "Mon, 14 Dec 2026 21:20:00 GMT",
       "imageUrl": ""
     },
     {
       "category": "Deporte",
-      "title": "Cigales reconoce a sus mejores deportistas en la V Gala del Deporte, con cinco jóvenes promesas como protagonistas - Tribuna de Valladolid.",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOS1JLWHpfMzdkeTQwR1p1dGZySnJVelc0dHN3NlBkNWkzb1Itd25kQ0I5RFhzby1pVjlWY2tXTnRScGFqVnRvNlBIbVU2Qk9oUDZsYURQcGtSMVdFTDBNaE5UdGI5eHk1Vm93UjQ3Y0ZqM0RwSTVLUV8xb2E5ZWNhcW5WWHJuck5lWDYtbXZtdi1tVVRGTkYzdlY2eXd2eFJJWmtqcUtQSUUtc1piakNRMnpMTkpVcXU5UG92NW9zcFRHUzNJREZiZDdUby1vU3dKbjBUX1NPa3lIVXMzeEMzS0c2cmdqSWNtNUJPdVZMZTFxQnRjMWc?oc=5",
-      "source": "Tribuna de Valladolid.",
-      "pubDate": "Sun, 13 Dec 2026 22:22:00 GMT",
+      "title": "El Larguero, en directo: especial Premios AS del Deporte 2026: Pedro, Cazorla, Teresa Perales... - Diario AS",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRWJnLXMzZEFXMGFRLThHelFibDMyWDZob3FnRFhwOEpWakpUM2pxRU5wZW1OVzZZSlhMRUI4dkNEcGNyck1uSF96QzFfS1FLSVRGUF9pWkFaclVNbEx4bkY5Z1dmMWZXZnJ1ZGFITEozbG9XMmxiRU9JdE1RUjBqZWozd1BteWpRaGJqcUZpb2VZV2ZrQ0lpRjhMOVdhdVpoRnBub0lTVVp2UkIwRFI3Smx2VGxORDNHRzZybXVhNzl5SzN0eHF4YkZEdkfSAeABQVVfeXFMTnFfOXNCc2NhdDBTTEd0bTFzTmhYWjBiYWpnbWdWTlRWdWV3YVdraWU3cjNkRklna1BxaTBCMVRhYXVHbkVOTG1aUmxLTl94NWN3NlpKOVZ4OWdUc1RUSFVHMS1QSk1lT3pYZGtUalZjTGxqcDdtZlVnbnBXNGV6X2J2eS1ZWHY5WDVabzdvWVlFbF8zZ2ktQm1pYS1LSFRfMTlzNldyNk81cW5PM0tzcFJKc25BUUhPNWdOd1pFVXV1OGJfeUVjYURnZ3Rrd1BJdXJhN2lxSTVOVGZ0dTdpNVo?oc=5",
+      "source": "Diario AS",
+      "pubDate": "Mon, 14 Dec 2026 21:18:06 GMT",
       "imageUrl": ""
     },
     {
       "category": "Deporte",
-      "title": "La Bañeza premia a sus referentes deportivos: todos los galardonados de la XXII Gala del Deporte - León 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTHM5Q1ZFWUpjd2NPNnFvMWhlN3h6ampueDZSVVdOTTlQRHdsRDZNM25oMEdkcDVLS0NyRUpBbWtXakJIOXdIbzBHNDJWNTNEcW05M3VxQmk4elFKdnF6SDZ3VzFubGZ2cG5INWtpdlo2aVBodlIxX0puVXZxQVgtdlJLODFraWFiVTRpa0RXZHpXdFVzWDJoXzdYS2dDN0J4TFhybTZxbFhmQmNaUi1YOGJDZTdYbWFoSzJzeTliUktybzhHNThNRHhlMTdPTmtx?oc=5",
-      "source": "León 24 Horas",
-      "pubDate": "Sun, 13 Dec 2026 22:08:40 GMT",
-      "imageUrl": ""
-    },
-    {
-      "category": "Socorrismo",
-      "title": "Unidad de Rescate acuático móvil afectado - abc.com.py",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vWXdSLUt0QkZXX21WMXJuZ1BvX201TThJZEJ4TVp4RTNCd3BrcDFYWnJ5b0ZONzRMSzhCNE1mc19wNXpBQ2NlcVpIb3RJVVNXb3c?oc=5",
-      "source": "abc.com.py",
-      "pubDate": "Sun, 13 Dec 2026 21:41:21 GMT",
+      "title": "Sergio Camello, premiado en los Premios AS del Deporte por su labor solidaria - Unión Rayo",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTmZLOVA5bF9xSHZScGM5aEpfSWFnU21TR3FValF4ZTc4Q0JqWENmSkE0M2R1RXhVODl5RFF4UnpGa2RLejJaXzJFeUdBVXZLdnc4NF9UNGIwbnBLVWV1RmZXbVRtNGNXNUd0N0JlcmRMS1hwRkc3TmRReWJoeEdHTlV1ODd3U3JSN05RUWcybHdUUGtNWXlsMXRibEwyNTA?oc=5",
+      "source": "Unión Rayo",
+      "pubDate": "Mon, 14 Dec 2026 21:14:36 GMT",
       "imageUrl": ""
     },
     {
       "category": "Deporte",
-      "title": "El Club Natación Melilla conquista el XX Trofeo de Natación ‘Ciudad de Melilla’ - Melilla Hoy",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWY1R1g0dUk1VTQycWt3cjFNWERZdVRCRXNYbThVcXAycTJWWjBpdjQ3X1ZnRndLbGw2ZWdkX2Z6ME9FaHo4a3RjS2QtTFI1Q2ZyUkc3YnF0M3lHTGpNM0ZGRFJsVnA0V3BORWlnN1FNVDVlV1MxY3JyblExX1RIX0tSWi1qc3ZwZURRbFdrQ3N2NDUyU1FnWkR3dmZsZ2tobUVNVWhGWdIBpwFBVV95cUxQZWY1R1g0dUk1VTQycWt3cjFNWERZdVRCRXNYbThVcXAycTJWWjBpdjQ3X1ZnRndLbGw2ZWdkX2Z6ME9FaHo4a3RjS2QtTFI1Q2ZyUkc3YnF0M3lHTGpNM0ZGRFJsVnA0V3BORWlnN1FNVDVlV1MxY3JyblExX1RIX0tSWi1qc3ZwZURRbFdrQ3N2NDUyU1FnWkR3dmZsZ2tobUVNVWhGWQ?oc=5",
-      "source": "Melilla Hoy",
-      "pubDate": "Sun, 13 Dec 2026 21:39:27 GMT",
+      "title": "Los siete momentazos de los Premios AS del deporte: del 'Bailemos' de Camello a las portadas del equipo 'dorado' de gimnasia rítmica - El HuffPost",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRkdDcGFxQmlkX1JEem1WWFgyd2RCUmFSQnRlQXZTX1A3bUZTeEFrZGdQUk9MOGRwb3dqNjc0eERsalljQWZxVTZBdEtPNTZPRGtqWmRRMjZ3a0VqTERzRUplVWZxQkpZTVZvMC1rY2phRmZQWmRwUk5ZSUk1M1FIVllJSUdjaWdJZ3poMVpCZEtPelNWNE1udDR4dHFpdTk0a3BiUnhNbG1JTjdnNnBvUXFRWGRZQjNsX1h0cFdHWktrb2htOHBMNUVOUHRhX0wzMDd5YW9rUXE5ZDNpWjk00gHzAUFVX3lxTE52VV9jc2ozXzFPN3lOa3dyNXdwZVJqSVBZOURkMzB2YVJ5aktteUJUaFczUEUxZm9uTFVMcnRzS005cVN1cGlNaWFMSmZaaDhlTmd6Z0J4VEliSGgtOGlFSFBXbG5ad1ZmcDhPUlJnbVo5a21kcnh1MUQ2TzgyT2dSeE5wSXp3MjVmSW1FTlhaZEpmU1I4Q2x1aTFTYXhhQ19DRzRTdGRqbHRGQXpONUs2ZUlzVVNGdktYVUdfdktUdXhneVM5ZVF1U0JJZG1Fb3VNOFlJMTRwUFJNS2ZaaG5EeTlMYUlnMDhOcUxwTUNIZTQ1MA?oc=5",
+      "source": "El HuffPost",
+      "pubDate": "Mon, 14 Dec 2026 21:14:23 GMT",
       "imageUrl": ""
     },
     {
-      "category": "Socorrismo",
-      "title": "Bomberos (Laguna del Sauce): realizaron maniobras de rescate acuático para reforzar su preparación - Cadena del Mar",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSU10alV1Q3AwNUNPUWJHb2RPZTN0WDJTNnFiM1RLU3k1bXlRdEpSTTRlUWNSWXcxMUx3WTVGbHV4cDlUSU90Q1B6b2VWTUVLcDFtMTlRbHpXQ0p5UERmb2dNcGxCMVA1cWVYN1g3LS05VkMwTDFxeXZUWDVZSFpPdzlEWUU0SC1sc3NRLWRCMEFUVGYwVFBONU1YXzg0bFpTbFl1d0lDWTNzQnpCM3l6Y0JWN2lxRktMZUY5d2xESW53TFNOenMxVV9mQQ?oc=5",
-      "source": "Cadena del Mar",
-      "pubDate": "Sun, 13 Dec 2026 20:44:47 GMT",
+      "category": "Deporte",
+      "title": "Lugo ejerce de anfitrión y protagonista en los Premios Deporte Galego 2025 - El Progreso de Lugo",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVmQ5eGRvT1Nza2pYdXdhay0tcW1QVDZsbTBPMXlGaC14Q21rTS0yeDdjLTl6U0ppUGFQUjFkRDlVWGhTalZjWW4zUVpaVVIyTWR5QnlZblBXbkZnbllLM1JUQmc0ZVAzT3lUdHByTEowaGNvQlVGM2xucVFuMFQ2T2c5aXlSbHVESW5sNmpRZWJqRGxBaEdIYXhacU9UeW9haHBIbmhlRENkM0Nkal9tUFBqblN1bzZfTnRBZnFHWnBhaEdqY0440gHMAUFVX3lxTE1lU2REdEFZU0c4WG5tS2JtZ0V0Z0dpd3BLT0VEMUZ4UHRtczU1MEhGazRMS1JQR2pId0tsVXpTcXRRZ1JjV3JibElqZDdtNlloeWRFVl93N2thU2RsajFURHM1c2xFZDEzZXl1TWo1dFE2SmhJblFTVGRyRnl6MXJZU0tOdEdfRlNBZVM4Q0VLWjNBRzRNX0o3a1BvWHVjT0I0eHpvZ2VSUEZUZ2JGbEtHVHhfSmFXT0pNaVZJekVTZjVQX29WM2NDcGRKdQ?oc=5",
+      "source": "El Progreso de Lugo",
+      "pubDate": "Mon, 14 Dec 2026 21:11:55 GMT",
+      "imageUrl": ""
+    },
+    {
+      "category": "Deporte",
+      "title": "Mbappé, reconocido en los Premios AS del Deporte 2026 - Diario AS",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWTN6RXQ0ekhqMmNaMF93S1VzYTNOdThIOF9nNlhkdG5uVlFvalN6bjNFWmc0RjgyemZmeUlpQlRVaFRQQ25PWnVSdXdNbzY0TW1DbFVaV1FRMFdpTGJLbF9ObkNpVC1HMFliekFoVmVZUU1RMEFGNGpnRzFWNko0MkVmVldrQ3ZCVFhQUVdn?oc=5",
+      "source": "Diario AS",
+      "pubDate": "Mon, 14 Dec 2026 21:06:49 GMT",
       "imageUrl": ""
     }
   ]
