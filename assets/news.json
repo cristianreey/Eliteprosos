@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-24T22:32:20.302Z",
+  "updatedAt": "2026-12-25T04:53:32.360Z",
   "hoursWindow": 168,
   "items": [
+    {
+      "category": "Deporte",
+      "title": "El Festival de Natación Campus Auga reunió a una treintena de personas - La Voz de Galicia",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY0FNUDhWOFFfdmJaSkFpVExzUm9EZ2tkcW1aUEo3MzFmZmFMM2dhSl9Gam56eHNqaVJ1OUVFRHZKbmljM3Fxa0xXVWVfcW1BcmwtVWF1VXBseHUwWkxRMTlGa3doQ3JCams5d0VkaUVHRnFuQ0pGVFJPckNmQndvS3dyOUhzMy11R3hEUUgzbGhyelJDVmtBN2FYeWF1TXBwM2NXVDJsdjBWcHMxWkVZVXJlLTJPVkRVY1N3Y3dhUWJCVkVRbEVCeXZSeUQ5bk9ZRGR0VGxHVdIB8wFBVV95cUxPc0h2U1hrMGJ4emFHbm8tQS0wb2NiZGtTRVg4MkE3XzNoX0ZVRnlLWWR3a0w0QzdFUHBlV1FXV3RKaWg3RVFEQ0ctbTFGRUtnRzJEWmhhTFhPX3pQZURXcm5jVFE4RDdXWGEwWlI3UDlQY1NNbWNKTkJKYWVhUFEwMElxYW10Z3lleVBMaGFxUDJ5dFhHYURxb2hmTWp0N2ZGUXV5eHRWZ2JnU2hPcVJvclRqaVNQT1dxNzBhLTYwQ0ZyWFI5SU5LeUFzaUtrRm1YTkI0UHJiMXJQbDFEaUlsV1d1Znh5M3RLTDZpNEUxYS1lS0E?oc=5",
+      "source": "La Voz de Galicia",
+      "pubDate": "Fri, 25 Dec 2026 04:00:47 GMT",
+      "imageUrl": ""
+    },
+    {
+      "category": "Deporte",
+      "title": "Las sequías más largas en el deporte de Estados Unidos - Diario AS",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQczk1Yzd1TWp1dERhZnBlRXh3T2Vscjlzb3lURmtSQ0hQQjRwd0o4c0gtVGVGQzVYS1p5NG4zc2VmVjJqVVNDUkRlem9SM3czdTF3bFNpSmxZMExaejVvUEJrcjBVVC1xR1Rwb3dfX2J2QWxlYzBVQmh2XzJPdFI1MXQ0c0JQQVNrQS1Hbmh3OE1vZ1BLTGF3N1NR0gGuAUFVX3lxTFBGdXVpQzhiSDZ6LUcxT1Zua0JrOTJqXzEzZzZMRmNwYnBLNDJ0cWgwX1ctNmx4UXRQMWREQ2xaVnZkbDlFam12VHFnRUNYMzVLdWFCZkpoaWp1SldsSjlNc3lHWnZ5VTgzTE9IRXhfQkkxc1hNZDFjM3pOXzVjeGkwX1lseTM0ZW1EMi1WMm1pOHE2YkxiUE0tZTY0QVotOFcxbkMyUXRIdFhNVmgtZw?oc=5",
+      "source": "Diario AS",
+      "pubDate": "Fri, 25 Dec 2026 01:50:00 GMT",
+      "imageUrl": ""
+    },
+    {
+      "category": "Deporte",
+      "title": "Feliz Navidad para el deporte altoaragonés - Cadena SER",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeWM3U01FQzFmcmh5Zlh0UTZKNm9HaTIxa1ZwZmozX01qNWpjSmc4YjBCTFRPMk42cFZfWnd5ZUJLOFVjd3RmeVlYUkpNY3BXSlpJdEQ2RTd3aWQ0LUpFUGhua09vaVFUdnE0RXFvUDhVZk53SWFCdThnODRveEs5dzg5VXFuZHk0UnVhbkQ0bkI2NzRGOEZhN09vQ1LSAbABQVVfeXFMT1MzZEU5c1dzR05xSFZVQ3ExMERURkNlWkxEZlpfdk1Od0N0TFpKVVI0MkRrVnphMTFVTEZLNUJSTVdEM0I4UzNmSy1yTUlTU3RPVlc0ZFBNNy1JdzlJYjkwLVRISHZpMU9ERjdKUWJ6ZTFTZ0RiSTd5R2FSREo4ZUt5MTItU1VHRC1FNV9kM3RlLVpuaUxZVUExX1BZbENLeWZLN0U4MGRDNUVIRUM5R1o?oc=5",
+      "source": "Cadena SER",
+      "pubDate": "Thu, 24 Dec 2026 22:57:30 GMT",
+      "imageUrl": ""
+    },
     {
       "category": "Deporte",
       "title": "Los equipos que más decepcionaron en el deporte mundial este 2026 - UNANIMO Deportes",
@@ -12,10 +36,34 @@
     },
     {
       "category": "Deporte",
-      "title": "El Rey Felipe VI pone el deporte como ejemplo de una España cohesionada - IUSPORT",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcDVWV3VqYzB4MUw1S3BGM2g0SWZYU29PaE90V0k4S3BNS2NpWHR4aGExb29jV3B6SFVheFNKY1dVcjNZdUlldWpDTWw3dU1GUTN2S2xKSnVNUmktWU5TYTdZOXc1d1YyV2FwVy05RGNSdVAzLXpvVDQyeHh6bUw1RVhVQmdJVnlBUmo1d1JtODEzMUptbF9CcmxOVWtfb1dsRHpVTQ?oc=5",
+      "title": "Alexander Hasenburg, Mejor Nadador Absoluto de la temporada 25/26 - Agrupación Deportiva San Juan",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX3F2d2NKRDQ2YkJFX09PZkVBRVJyNDRZYjVUbllENWdmRlh1VnlJVTNZN25NeXlYbmN0d0tkNmM1SmNPREd6LUt5TFFtNTM0WHoyS3lUTGoxeDE3OVFSNWkxTEtnQzdsWExVWFN6UEdyUzNqWFl5bDRfSWdWaHp2THkwY0hObE0wRFlCZjlGYw?oc=5",
+      "source": "Agrupación Deportiva San Juan",
+      "pubDate": "Thu, 24 Dec 2026 21:50:30 GMT",
+      "imageUrl": ""
+    },
+    {
+      "category": "Deporte",
+      "title": "El deporte y la solidaridad reúnen a 200 participantes en el Reto 24Dx24K en el Parque del Andarax - Noticias de Almería",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSWY1R21YUlhlQkJoUUZhSlV1WHhzekdwYmhKVGR3TE9Ed2MtTW1sOHI1Nnpxbkt2M3prcTh6OEJBeHl2VVptMHBzQ0xzam93dkdOUjNxb0YzbjlkOF9UZ2pfYUZQc1NZMFFtSGJLVG0xNXkwcFFGTURYa0pKOWNzX3AzZTFZQkZ4ZEpqamE5Qkk3SnMwRk0wd1hKMm0wQ293a2tpYk1BUjlpb0ZxZEx5azRrY09US1hjcEN2UzUzcWk1NXFFRTFKUEVuSWg?oc=5",
+      "source": "Noticias de Almería",
+      "pubDate": "Thu, 24 Dec 2026 21:06:35 GMT",
+      "imageUrl": ""
+    },
+    {
+      "category": "Deporte",
+      "title": "El Rey Felipe VI menciona al deporte como ejemplo de una España cohesionada - IUSPORT",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaGdPc2pfZkJJSzlpazlaOS0zLVFmWTFtTXdoLW9ubUpXcWtVdE9wRVJwVXgwNFJWSnl2M0VBM0hGV29QcGR1eXBrbUxLOE02MDhTeGoyLU8taTJGdFpaRlVhTzdUNHhpb0xCU3RFZkx1blFja2k1M1U1TlZMSk11TVNzZE1NX3JtY2NxbFc4ay0tUkU4NkRsNWxQbWExRTdaN3ZFMTZwdVJUZw?oc=5",
       "source": "IUSPORT",
-      "pubDate": "Thu, 24 Dec 2026 20:53:57 GMT",
+      "pubDate": "Thu, 24 Dec 2026 21:01:20 GMT",
+      "imageUrl": ""
+    },
+    {
+      "category": "Deporte",
+      "title": "El Rey Felipe VI pone el deporte como ejemplo de una España cohesionada - IUSPORT",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVhsUW53NzNsNUttNHhpZS1jTHVaLTljWmxoV05HYkt6WEhIaFppRHZsejlmYkhLWnNiWGVsYnp5UUxmOTdNSWJiM01GTHZwbHVSY21EYzFCZnJib2RVdDlnNVlXVWs4bkZhUzFoSzBtN0R2aHBvUVIxUDJCelJsVmR2NWdZN0V1MkZycUMyY0ZNLURtLTNVY3lzN0JoSzBUR2wtRw?oc=5",
+      "source": "IUSPORT",
+      "pubDate": "Thu, 24 Dec 2026 20:54:16 GMT",
       "imageUrl": ""
     },
     {
@@ -39,7 +87,7 @@
       "title": "San Silvestre Training Day, tarde de deporte navideño en Paterna del Campo - Teleonuba",
       "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9GaGE1bzZySUpZcERvUHV3ZFE3ZkVPRERSd1k4ZGRuNU00TWJIT1FXRlQ1anNxWjdYa1ZlczFYbi0xNVVU?oc=5",
       "source": "Teleonuba",
-      "pubDate": "Thu, 24 Dec 2026 20:01:43 GMT",
+      "pubDate": "Thu, 24 Dec 2026 20:07:08 GMT",
       "imageUrl": ""
     },
     {
@@ -48,54 +96,6 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSFR4YnQwUGNyTGEwdlJWWHc4T01iRk1XT2N6RTZMbm5DdWR0VW1QWkw1bWlTZUR6YzRMVkVDdU1qVHd4UUtVVFV5YjdSRDBEd0NnSGIzYnV6Y0F4SThWYUw0U0ZyTFZzSl96dkhNOWVZUWYxeHo2NC0wamRFWG03R3MyS1JTZGlOLTZxU05oN0dGRFhtbkE?oc=5",
       "source": "CNN en Español",
       "pubDate": "Thu, 24 Dec 2026 18:51:57 GMT",
-      "imageUrl": ""
-    },
-    {
-      "category": "Deporte",
-      "title": "El deporte y la solidaridad reúnen a 200 participantes en el Reto 24Dx24K en el Parque del Andarax - www.noticiasdealmeria.com",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSWY1R21YUlhlQkJoUUZhSlV1WHhzekdwYmhKVGR3TE9Ed2MtTW1sOHI1Nnpxbkt2M3prcTh6OEJBeHl2VVptMHBzQ0xzam93dkdOUjNxb0YzbjlkOF9UZ2pfYUZQc1NZMFFtSGJLVG0xNXkwcFFGTURYa0pKOWNzX3AzZTFZQkZ4ZEpqamE5Qkk3SnMwRk0wd1hKMm0wQ293a2tpYk1BUjlpb0ZxZEx5azRrY09US1hjcEN2UzUzcWk1NXFFRTFKUEVuSWg?oc=5",
-      "source": "www.noticiasdealmeria.com",
-      "pubDate": "Thu, 24 Dec 2026 18:39:35 GMT",
-      "imageUrl": ""
-    },
-    {
-      "category": "Deporte",
-      "title": "Paula Vázquez, 52 años: «Desayuno después de hacer deporte. Necesito sí o sí una tostada de aguacate, huevos revueltos, mucha fruta, yogur y un té» - ABC",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdmVjRmkzcldoRXhwbGFQRlVkOUhuSjduRFJzMGgyai1kSlpoTUx0RmRFLTRHRmNJOEwzVUNqUnJaTmtsSkxCUVZuN2lvNWV4eXItaEZicUhTOGlwLUwwcXRrODNEX0lHWUlWbkY0blRZaFkzcl9LMFFXM3lPN0hHVFh4eGhZV3h5YWE4QzdxT3NEeXI5NjF6by1mSkluYTZsWnfSAacBQVVfeXFMTU1PZVBaOG5iS1JaYVVBQUd6dmM5OUtoX2t3SG5RV3lwbDFqNVY0RkVTZ3hfaXJpNnphSHd3R3N4eHhtUUd2WUgxZVRXRkdWc0I2dHVod25aM1JvdGdWRTY0cGE5M3luS1Boa1BfRmpqN1d6cUhZdWlPWHl2U1k1dF84VkwwVmUtUFUzU3RtVFlqaF92blZROVlkOVpFbW4zVEpnUTFKZW8?oc=5",
-      "source": "ABC",
-      "pubDate": "Thu, 24 Dec 2026 18:00:00 GMT",
-      "imageUrl": ""
-    },
-    {
-      "category": "Deporte",
-      "title": "Ona Carbonell: \"Iris Tió es increíble, hace parecer fáciles las cosas muy difíciles cuando está en el agua\" - El Periódico",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeUtsNV85cEZwaFMxMThzZTJyOTJ6c29rRWFRTmY2ODJhUGtReXJ5ZkZUOEJadmN3d3BoSXNheTNCTEpBVWdpMjU3Yk1rWkM4Z3Jpcll3YXh3clRMSEVJNkk0TzhMN0VhSmlTMklWSFlJNjhtM3hlWi1jQ0l3MG12REpWa2NjbEh6Vl91RVNsV0JTNnFScEHSAZYBQVVfeXFMTXNtRmxKQnd2dDAxNnkwRzRxaFhqcWt0Q3FDVGhCeUMwcERJVndvcUJXNTVmcDgtN1prbUN2MGtSYVpOWjY4RFRYM0NzMlZPcV9SdXVxQnpiWUdBUHZNZlBFYWVrTFZ5UW1xTkExTTZUdFlZcFV4cWJ4RnY5WFo4OEMzajh5VXN2eEYyWUFUZmM3SUlWNmZB?oc=5",
-      "source": "El Periódico",
-      "pubDate": "Thu, 24 Dec 2026 17:54:33 GMT",
-      "imageUrl": ""
-    },
-    {
-      "category": "Deporte",
-      "title": "Resumen deportivo 2026 | Panamá tuvo un 2026 histórico con la mira puesta en Los Ángeles 2028 - EFE - Agencia de noticias",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOGF0eC1RQk1WTkVZMW15SmhZQUZoRHRqQzFiNEk4a1I1ODVaaWtKR2d6RXRKTkxvUVhVVFhlVFRhNFFnVlNkRDVEU09uLWFSVWZqVlNwQ3labXVaSjVkLVBRUW1SSkZTODdWeXJ2MXJhZXFoX20yY1g4dzNQN29ELUtaMFA1R3lw?oc=5",
-      "source": "EFE - Agencia de noticias",
-      "pubDate": "Thu, 24 Dec 2026 17:02:17 GMT",
-      "imageUrl": ""
-    },
-    {
-      "category": "Deporte",
-      "title": "El plan de Dubái para que el deporte aporte 4.660 millones de euros a su PIB - Expansión",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZzQtU2E1UDU1ZHZHRjRhTGlLMEZqSmtkTXRNWTJBazFaWW9QcmI0NEpTdWltVjdCclhuMzJCZ2NybWpuU0tLRkNxRl9kQ3drcjF2MGExektkbzVoZ1hXcWpQNThxNXNMTEV2eWg2c2dJZDVEVUl5YkVrakZ5X3F0dy0xTWUwdl82X0hlMGdVcnlSaTVBLU5wSTZKaFMyOUhfT1F5WUliN3dFVDRh0gGsAUFVX3lxTE1IaWl3Z1I1UnZxUlI4RHNGUWlNSHFtRmJqRzVjU1hkam5fcjN5SXdxbndXQkpTYk5HSjNKb3BoZzZSZ2lkaFQtTHEwM1lMb0Q4blpTcU5oZkpQR251VUdOTzQ0X2drcGZZcFB5NDliNUl6QlF6X3ZGbWlvVFlrTUZuU3BjUjV4TklPWWRnZzUxS0RNa2ZfZUZsTE12dWxvZ2E3RkVEd0pCWG5oV1g?oc=5",
-      "source": "Expansión",
-      "pubDate": "Thu, 24 Dec 2026 16:46:26 GMT",
-      "imageUrl": ""
-    },
-    {
-      "category": "Deporte",
-      "title": "El Premio José Luis Fernández en el deporte femenino ya es una realidad - MARCA",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX1RfU0syVVN3VHJ4YW5ENHRJSXI5Wk5vbk00OXB1WnZFMXVfRTlmUjlHSnNObTBjYTMtbjhuRVZaUjEtbnZtM0x6T0RTcnV1Sm1VUDd1T2xBM0tSS1NWeWgzVWY2bExZMjZrb1RfRDR2ZHkwRGFxMkFjRDZxdzBXd2cwRG1uMG5wS0tPTU9GRGNqTFV4NWdQOXZvZVZKWDd1bDVtaUhhRTN4YnJo0gGsAUFVX3lxTFBGMmt2UjhsQjZPUmhCeDh4bVVPb1ZVZ0Njck9JMUJ6T2ZZN0pMWXhmakxzRGM2clZPRzh4eEdEazJMQjFDRC0wVE43OGJtQ3VDVmpnY1NqNkdHVFdJRXNEa1pQb2k2SENwcmxFZWZ4a1BOSjdmeDZZbkxGa3MyWmZ5ZUEyWlNlMkJhNkRlR1J5RVFzWU1VRGZSV0ViZWdSVEdxRVBzeWhQUGRxUE4?oc=5",
-      "source": "MARCA",
-      "pubDate": "Thu, 24 Dec 2026 16:19:56 GMT",
       "imageUrl": ""
     }
   ]
